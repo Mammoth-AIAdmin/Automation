@@ -196,6 +196,25 @@ npm run report:camp-cluster:client
 npm run report:camp-server:client
 ```
 
+### Run Failed Test Scripts
+
+```
+What it does:
+
+reruns only the last failed Camp Server tests with --last-failed
+keeps writing into the existing allure-results
+normalizes suites
+flattens the legacy Camp Server Run converted flow wrapper step
+strips Source AIQ: lines
+regenerates the Mammoth-branded Camp Server shareable report
+refreshes index.html
+
+Commands:
+npm run report:camp-cluster:last-failed:client
+npm run report:camp-server:last-failed:client
+
+```
+
 
 ### Run one family
 
