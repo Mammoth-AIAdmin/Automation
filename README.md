@@ -189,6 +189,13 @@ Use direct Playwright commands for the active Vision Spring modules.
 ```bash
 npm test
 ```
+### Run Module with Mammoth branding report
+
+```bash
+npm run report:camp-cluster:client
+npm run report:camp-server:client
+```
+
 
 ### Run one family
 
