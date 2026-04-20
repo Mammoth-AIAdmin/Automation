@@ -215,6 +215,19 @@ npm run report:camp-server:last-failed:client
 
 ```
 
+### Run Failed Test Scripts Specifically for DigitEYESCamp_Server 
+
+```bash
+npx playwright test "tests/DigitEYESCamp_Server/<FAILED_MODULE>" "tests/DigitEYESCamp_Server/<NEXT_MODULE>" "tests/DigitEYESCamp_Server/<NEXT_MODULE>" --workers=1 --reporter=allure-playwright
+**Example:** npx playwright test "tests/DigitEYESCamp_Server/04_Camp_Server_India_Examination" "tests/DigitEYESCamp_Server/05_Camp_Server_India_Opthalm" "tests/DigitEYESCamp_Server/06_Camp_Server_India_Dispense" "tests/DigitEYESCamp_Server/07_Camp_Server_India_Participants" "tests/DigitEYESCamp_Server/08_Camp_Server_India_Summary" --workers=1 --reporter=allure-playwright
+node scripts/normalize-allure-suites.js
+node scripts/flatten-generic-allure-steps.js
+node scripts/strip-source-aiq-from-allure-results.js
+npx allure generate allure-results --clean --single-file -o Result/allure-report-camp-server-shareable
+node scripts/customize-allure-report.js Result/allure-report-camp-server-shareable
+Copy-Item Result/allure-report-camp-server-shareable/index.html Result/index.html -Force
+```
+
 
 ### Run one family
 
